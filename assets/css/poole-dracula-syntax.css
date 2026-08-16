@@ -1,0 +1,82 @@
+/*
+ * poole-dracula-syntax
+ *
+ * Rouge/Pygments syntax highlighting to match poole-dracula.css. Token
+ * colors are the official Dracula Pygments mapping
+ * (https://github.com/dracula/pygments), translated to Rouge's short
+ * class names (the ones Jekyll's default highlighter emits).
+ *
+ * This is a full replacement for Jekyll's generated syntax.css, not an
+ * overlay, load it in place of your existing one.
+ *
+ * Colors are read from the same custom properties poole-dracula.css
+ * defines, so overriding a token in _config.yml's poole_dracula: block
+ * updates the highlighter too, no separate config needed here.
+ *
+ * MIT licensed, same as Poole/Hyde.
+ */
+.highlight .hll { background-color: var(--dracula-current); }
+.highlight .c { color: var(--dracula-comment); } /* Comment */
+.highlight .err { color: var(--dracula-red); background-color: rgba(255,85,85,.15) } /* Error */
+.highlight .k { color: var(--dracula-pink); } /* Keyword */
+.highlight .o { color: var(--dracula-pink) } /* Operator */
+.highlight .cm { color: var(--dracula-comment); } /* Comment.Multiline */
+.highlight .cp { color: var(--dracula-pink) } /* Comment.Preproc */
+.highlight .c1 { color: var(--dracula-comment); } /* Comment.Single */
+.highlight .cs { color: var(--dracula-cyan); } /* Comment.Special */
+.highlight .gd { color: var(--dracula-red); background-color: rgba(255,85,85,.15) } /* Generic.Deleted */
+.highlight .ge { font-style: italic; color: var(--dracula-yellow) } /* Generic.Emph */
+.highlight .gr { color: var(--dracula-red) } /* Generic.Error */
+.highlight .gh { color: var(--dracula-purple); font-weight: bold; } /* Generic.Heading */
+.highlight .gi { color: var(--dracula-green); background-color: rgba(80,250,123,.15) } /* Generic.Inserted */
+.highlight .go { color: var(--dracula-comment) } /* Generic.Output */
+.highlight .gp { color: var(--dracula-green); } /* Generic.Prompt */
+.highlight .gs { font-weight: bold; color: var(--dracula-orange) } /* Generic.Strong */
+.highlight .gu { color: var(--dracula-purple); font-weight: bold; } /* Generic.Subheading */
+.highlight .gt { color: var(--dracula-red) } /* Generic.Traceback */
+.highlight .kc { color: var(--dracula-purple); } /* Keyword.Constant */
+.highlight .kd { color: var(--dracula-pink); font-style: italic } /* Keyword.Declaration */
+.highlight .kn { color: var(--dracula-pink); } /* Keyword.Namespace */
+.highlight .kp { color: var(--dracula-pink) } /* Keyword.Pseudo */
+.highlight .kr { color: var(--dracula-pink); } /* Keyword.Reserved */
+.highlight .kt { color: var(--dracula-cyan); } /* Keyword.Type */
+.highlight .m { color: var(--dracula-purple) } /* Literal.Number */
+.highlight .s { color: var(--dracula-yellow) } /* Literal.String */
+.highlight .na { color: var(--dracula-green) } /* Name.Attribute */
+.highlight .nb { color: var(--dracula-purple); font-style: italic } /* Name.Builtin */
+.highlight .nc { color: var(--dracula-cyan); } /* Name.Class */
+.highlight .no { color: var(--dracula-purple) } /* Name.Constant */
+.highlight .nd { color: var(--dracula-green) } /* Name.Decorator */
+.highlight .ni { color: var(--dracula-pink); } /* Name.Entity */
+.highlight .ne { color: var(--dracula-red); } /* Name.Exception */
+.highlight .nf { color: var(--dracula-green) } /* Name.Function */
+.highlight .nl { color: var(--dracula-cyan) } /* Name.Label */
+.highlight .nn { color: var(--dracula-fg); } /* Name.Namespace */
+.highlight .nt { color: var(--dracula-pink); } /* Name.Tag */
+.highlight .nv { color: var(--dracula-fg) } /* Name.Variable */
+.highlight .ow { color: var(--dracula-pink); } /* Operator.Word */
+.highlight .w { color: var(--dracula-fg) } /* Text.Whitespace */
+.highlight .mf { color: var(--dracula-purple) } /* Literal.Number.Float */
+.highlight .mh { color: var(--dracula-purple) } /* Literal.Number.Hex */
+.highlight .mi { color: var(--dracula-purple) } /* Literal.Number.Integer */
+.highlight .mo { color: var(--dracula-purple) } /* Literal.Number.Oct */
+.highlight .sb { color: var(--dracula-green) } /* Literal.String.Backtick */
+.highlight .sc { color: var(--dracula-yellow) } /* Literal.String.Char */
+.highlight .sd { color: var(--dracula-yellow); font-style: italic } /* Literal.String.Doc */
+.highlight .s2 { color: var(--dracula-yellow) } /* Literal.String.Double */
+.highlight .se { color: var(--dracula-pink); } /* Literal.String.Escape */
+.highlight .sh { color: var(--dracula-yellow) } /* Literal.String.Heredoc */
+.highlight .si { color: var(--dracula-pink) } /* Literal.String.Interpol */
+.highlight .sx { color: var(--dracula-yellow) } /* Literal.String.Other */
+.highlight .sr { color: var(--dracula-red) } /* Literal.String.Regex */
+.highlight .s1 { color: var(--dracula-yellow) } /* Literal.String.Single */
+.highlight .ss { color: var(--dracula-purple) } /* Literal.String.Symbol */
+.highlight .bp { color: var(--dracula-purple) } /* Name.Builtin.Pseudo */
+.highlight .vc { color: var(--dracula-cyan); font-style: italic } /* Name.Variable.Class */
+.highlight .vg { color: var(--dracula-fg); font-style: italic } /* Name.Variable.Global */
+.highlight .vi { color: var(--dracula-purple); font-style: italic } /* Name.Variable.Instance */
+.highlight .il { color: var(--dracula-purple) } /* Literal.Number.Integer.Long */
+
+.css .o,
+.css .o + .nt,
+.css .nt + .nt { color: var(--dracula-comment); }

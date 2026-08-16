@@ -32,6 +32,10 @@
   --dracula-purple:     #bd93f9;
   --dracula-pink:       #ff79c6;
   --dracula-green:      #50fa7b;
+  --dracula-red:        #ff5555;
+  --dracula-cyan:       #8be9fd;
+  --dracula-yellow:     #f1fa8c;
+  --dracula-orange:     #ffb86c;
 }
 
 body {
