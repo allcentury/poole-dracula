@@ -1,0 +1,7 @@
+remote_theme: allcentury/poole-dracula
+
+plugins:
+  - jekyll-remote-theme
+
+poole_dracula:
+  purple: "#9580ff"

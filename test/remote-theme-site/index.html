@@ -1,0 +1,65 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="{{ '/poole.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/hyde.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/poole-dracula.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/poole-dracula-syntax.css' | relative_url }}">
+</head>
+<body class="theme-dracula">
+  <div class="sidebar">
+    <div class="container sidebar-sticky">
+      <div class="sidebar-about">
+        <h1><a href="#">AR</a></h1>
+        <p class="lead">Built via remote_theme against the real allcentury/poole-dracula repo, with a poole_dracula.purple override in _config.yml.</p>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="sidebar-nav-item active" href="#">Home</a>
+        <a class="sidebar-nav-item" href="#">About</a>
+        <a class="sidebar-nav-item" href="#">GitHub</a>
+      </nav>
+      <p>&copy; 2026. All rights reserved.</p>
+    </div>
+  </div>
+
+  <div class="content container">
+    <div class="post">
+      <h1 class="post-title">poole-dracula remote_theme smoke test</h1>
+      <span class="post-date">16 Aug 2026</span>
+
+      <p>This is body text, with a <a href="#">regular link</a> and some <strong>bold text</strong> mixed in. Here's some <code>inline code</code> too.</p>
+
+      <h2>A subheading</h2>
+      <p>More prose here to check line height and paragraph spacing against the dark background.</p>
+
+      <blockquote>
+        <p>A blockquote, quoting something someone said elsewhere.</p>
+      </blockquote>
+
+      <pre><code>function example(x) {
+  return x + 1;
+}</code></pre>
+
+      <div class="highlight"><pre><code><span class="k">class</span> <span class="nc">Example</span> <span class="o">{</span>
+  <span class="k">const</span> <span class="nv">x</span> <span class="o">=</span> <span class="mi">1</span><span class="p">;</span>
+  <span class="c1">// a comment</span>
+  <span class="k">return</span> <span class="s2">"a string"</span><span class="p">;</span>
+<span class="o">}</span>
+</code></pre></div>
+
+      <table>
+        <tr><th>Col A</th><th>Col B</th></tr>
+        <tr><td>1</td><td>2</td></tr>
+        <tr><td>3</td><td>4</td></tr>
+      </table>
+
+      <hr>
+
+      <div class="message">A message box. Link color above should be #9580ff (the overridden purple), not the stock #bd93f9.</div>
+    </div>
+  </div>
+</body>
+</html>
