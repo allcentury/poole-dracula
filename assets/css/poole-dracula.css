@@ -88,6 +88,16 @@ code {
 }
 pre {
   background-color: var(--dracula-bg-alt);
+  /* Poole's base pre-wrap + word-break: break-all silently clips or
+     mid-word-breaks any line built from multi-space runs (e.g. hand
+     -aligned ASCII tables/diagrams) on narrow viewports, verified in
+     isolation against bare Chrome, not just this theme's other rules.
+     Scroll instead of wrap, standard behavior for code blocks
+     everywhere and the only option that never mangles alignment. */
+  white-space: pre;
+  overflow-x: auto;
+  word-break: normal;
+  word-wrap: normal;
 }
 
 /* Quotes */
